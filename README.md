@@ -23,7 +23,7 @@ Soy estudiante interesado en la tecnología, la programación y el desarrollo de
 - Prepararme para el ámbito laboral.
 
 ## Contacto
-- GitHub: https://github.com/Edgar
+- GitHub: https://github.com/Edgar-Zermeno
 
 ---
 ¡Gracias por visitar mi perfil!
