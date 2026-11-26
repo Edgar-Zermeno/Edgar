@@ -23,7 +23,7 @@ Soy estudiante interesado en la tecnología, la programación y el desarrollo de
 - Prepararme para el ámbito laboral.
 
 ## Contacto
-- GitHub: https://github.com/Edgar-Zermeno
+- Linkedin : www.linkedin.com/in/edgar-alexander-zermeño-lópez-9a3674388
 
 ---
 ¡Gracias por visitar mi perfil!
