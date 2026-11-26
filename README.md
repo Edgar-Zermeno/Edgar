@@ -1,6 +1,6 @@
 # Edgar
 
-# ¡Hola! Soy Edgar Alexander Zermeño  López 👋
+# ¡Hola! Soy Edgar Zermeño López 👋
 
 🎓 Estudiante de Ingeniería en Computación.
 
