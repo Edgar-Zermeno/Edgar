@@ -1,6 +1,6 @@
 # Edgar
 
-# ¡Hola! Soy Edgar Alexander Zermeño 👋
+# ¡Hola! Soy Edgar Alexander Zermeño  López 👋
 
 🎓 Estudiante de Ingeniería en Computación.
 
@@ -23,7 +23,7 @@ Soy estudiante interesado en la tecnología, la programación y el desarrollo de
 - Prepararme para el ámbito laboral.
 
 ## Contacto
-- GitHub: https://github.com/TU_USUARIO
+- GitHub: https://github.com/Edgar
 
 ---
 ¡Gracias por visitar mi perfil!
